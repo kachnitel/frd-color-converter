@@ -1,8 +1,8 @@
 <?php
 
-namespace Frd\ColorConverter\Tests;
+namespace Kachnitel\ColorConverter\Tests;
 
-use Frd\ColorConverter\ColorConverter;
+use Kachnitel\ColorConverter\ColorConverter;
 use PHPUnit\Framework\TestCase;
 
 class ColorConverterTest extends TestCase

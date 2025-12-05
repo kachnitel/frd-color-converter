@@ -1,6 +1,6 @@
 <?php
 
-namespace Frd\ColorConverter;
+namespace Kachnitel\ColorConverter;
 
 /**
  * Utility class for color format conversion and luminance calculation.

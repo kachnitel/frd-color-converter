@@ -1,5 +1,5 @@
 {
-  "name": "frd/color-converter",
+  "name": "kachnitel/color-converter",
   "type": "library",
   "description": "Lightweight PHP library for color format conversion (hex, RGB, HSL) and luminance calculation",
   "keywords": ["color", "converter", "hex", "rgb", "hsl", "luminance"],
@@ -12,12 +12,12 @@
   },
   "autoload": {
     "psr-4": {
-      "Frd\\ColorConverter\\": "src/"
+      "Kachnitel\\ColorConverter\\": "src/"
     }
   },
   "autoload-dev": {
     "psr-4": {
-      "Frd\\ColorConverter\\Tests\\": "tests/"
+      "Kachnitel\\ColorConverter\\Tests\\": "tests/"
     }
   }
 }

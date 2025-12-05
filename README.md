@@ -1,4 +1,4 @@
-# FRD Color Converter
+# Color Converter
 
 Lightweight PHP library for color format conversion and luminance calculation.
 
@@ -13,13 +13,13 @@ Lightweight PHP library for color format conversion and luminance calculation.
 ## Installation
 
 ```bash
-composer require frd/color-converter
+composer require kachnitel/color-converter
 ```
 
 ## Usage
 
 ```php
-use Frd\ColorConverter\ColorConverter;
+use Kachnitel\ColorConverter\ColorConverter;
 
 $converter = new ColorConverter();
 
